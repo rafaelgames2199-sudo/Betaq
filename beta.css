@@ -1,0 +1,58 @@
+body {
+    background-color: red;
+    margin: 0;
+    overflow: hidden;
+    touch-action: none;
+}
+.foto {
+    height: 450px;
+    width: 350px;
+    min-width: 2230px;
+    position: absolute;
+    
+}
+.personagem {
+    width: 120px;
+    position: absolute;
+    bottom: 230px; 
+    z-index: 10;
+}
+
+
+#hud { 
+    position: fixed; 
+    top: 15px; left: 15px;
+    z-index: 100; 
+    display: flex; }
+.label-hp { 
+    color: white;
+    font-family:
+    sans-serif;
+    margin-right: 5px;
+    font-weight: bold
+    ; }
+#barra-bg {
+    width: 120px; 
+    height: 12px; 
+    background: #500;
+    border: 2px solid white;
+}
+#vida-atual {
+    width: 100%; height: 100%; 
+    background: #0f0;
+    transition: 0.3s; 
+}
+
+
+.direta, .esquerda, .atacar, .pular, .subir {
+    position: absolute;
+    cursor: pointer;
+    touch-action: manipulation;
+}
+
+/* Layout dos botões para Celular */
+.esquerda { width: 85px; left: 20px; bottom: 40px; }
+.direta   { width: 85px; left: 115px; bottom: 40px; }
+.atacar   { width: 75px; right: 170px; bottom: 30px; }
+.pular    { width: 75px; right: 90px; bottom: 30px; }
+.subir    { width: 75px; right: 10px; bottom: 30px; }
